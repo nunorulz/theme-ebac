@@ -1,0 +1,29 @@
+# Arquivos de Sistema e IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs e Cache
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.eslintcache
+
+# Node e Dependências de Desenvolvimento
+node_modules/
+dist/
+build/
+
+# Arquivos do WordPress (caso algum acabe aqui por erro)
+wp-config.php
+wp-content/plugins/
+wp-content/blogs.dir/
+wp-content/upgrade/
+wp-content/backup-db/
+wp-content/themes/twentytwentyfive/
+
+# Arquivos específicos do LocalWP
+*.sql
+.localwp.json
