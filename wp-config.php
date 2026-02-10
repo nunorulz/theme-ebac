@@ -21,13 +21,16 @@
 
 // ** Database settings - You can get this info from your web host ** //
 /** The name of the database for WordPress */
-define( 'DB_NAME', 'ebac' );
+define( 'DB_NAME', 'root' );
+/* define( 'DB_NAME', 'ebac' ); */
 
 /** Database username */
-define( 'DB_USER', 'ebac_user' );
+define( 'DB_USER', 'root' );
+/* define( 'DB_USER', 'ebac_user' ); */
 
 /** Database password */
-define( 'DB_PASSWORD', '@NVEk4FdOgE7]V0F' );
+define( 'DB_PASSWORD', 'localhost' );
+/* define( 'DB_PASSWORD', '@NVEk4FdOgE7]V0F' ); */
 
 /** Database hostname */
 define( 'DB_HOST', 'localhost' );
