@@ -17,7 +17,6 @@ dist/
 build/
 
 # Arquivos do WordPress (caso algum acabe aqui por erro)
-wp-config.php
 wp-content/plugins/
 wp-content/blogs.dir/
 wp-content/upgrade/
