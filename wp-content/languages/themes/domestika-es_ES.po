@@ -1,0 +1,29 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Domestika Theme\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-02-11 16:44+0000\n"
+"PO-Revision-Date: 2026-02-11 16:48+0000\n"
+"Last-Translator: \n"
+"Language-Team: Spanish (Spain)\n"
+"Language: es_ES\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.1; wp-6.9.1; php-8.2.12\n"
+"X-Domain: domestika"
+
+#. Author of the theme
+msgid "Anônimo"
+msgstr ""
+
+#. Name of the theme
+#. Description of the theme
+msgid "Domestika Theme"
+msgstr "Domestika Tema"
+
+#: index.php:37
+msgid "Made with WordPress"
+msgstr "Hecho con Wordpress"

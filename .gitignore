@@ -16,13 +16,6 @@ node_modules/
 dist/
 build/
 
-# Arquivos do WordPress (caso algum acabe aqui por erro)
-wp-content/plugins/
-wp-content/blogs.dir/
-wp-content/upgrade/
-wp-content/backup-db/
-wp-content/themes/twentytwentyfive/
-
 # Arquivos específicos do LocalWP
 *.sql
 .localwp.json
