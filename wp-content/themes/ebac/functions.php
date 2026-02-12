@@ -15,6 +15,8 @@ function domestika_setup_theme(){
 
     $GLOBALS['content_width'] = 1130;
     load_theme_textdomain('domestika', get_template_directory() . '/languages');
+    add_image_size('featured-medium',870,500,true);
+    add_image_size('featured-page',1920,400,true);
 }
 
 add_action( 'after_setup_theme', 'domestika_setup_theme' );
